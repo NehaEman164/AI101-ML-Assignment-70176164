@@ -70,5 +70,31 @@ run its cells in order.
 
 Each task has its own report PDF
 
-inside its report folder.
+inside its report folder.         
+
+\## Files
+
+
+
+\- Notebook: A2\_Concrete\_Strength/A2\_notebook.ipynb
+
+\- Report: A2\_Concrete\_Strength/report/70176164\_A2\_Report.pdf
+
+\- Figures: A2\_Concrete\_Strength/figures/
+
+\- Data instructions: A2\_Concrete\_Strength/data/README.md
+
+\- AI use disclosure: AI\_DISCLOSURE.md
+
+
+
+\## How to run
+
+
+
+&#x20;   pip install -r requirements.txt
+
+
+
+Open A2\_Concrete\_Strength/A2\_notebook.ipynb and run all cells from top to bottom (random seed = 42).
 
