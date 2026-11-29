@@ -28,7 +28,13 @@
 
 | C | C2 | News Summarisation |
 
+\- B3 Notebook: B3\_Clothing\_Reviews/B3\_notebook.ipynb
 
+\- B3 Report: B3\_Clothing\_Reviews/report/70176164\_B3\_Report.pdf
+
+\- B3 Figures: B3\_Clothing\_Reviews/figures/
+
+\- B3 Data instructions: B3\_Clothing\_Reviews/data/README.md | Pool B | B3 | Predicting Star Ratings of E-Commerce Clothing Reviews |
 
 \## Project Structure
 
@@ -70,7 +76,7 @@ run its cells in order.
 
 Each task has its own report PDF
 
-inside its report folder.         
+inside its report folder.
 
 \## Files
 
@@ -81,6 +87,14 @@ inside its report folder.
 \- Report: A2\_Concrete\_Strength/report/70176164\_A2\_Report.pdf
 
 \- Figures: A2\_Concrete\_Strength/figures/
+
+\- B3 Notebook: B3\_Clothing\_Reviews/B3\_notebook.ipynb
+
+\- B3 Report: B3\_Clothing\_Reviews/report/70176164\_B3\_Report.pdf
+
+\- B3 Figures: B3\_Clothing\_Reviews/figures/
+
+\- B3 Data instructions: B3\_Clothing\_Reviews/data/README.md
 
 \- Data instructions: A2\_Concrete\_Strength/data/README.md
 
